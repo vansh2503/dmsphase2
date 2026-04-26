@@ -1,0 +1,85 @@
+
+> dms-frontend@1.0.0 build
+> tsc && vite build
+
+src/App.tsx(27,28): error TS2306: File '/Users/saipranavsoma/IdeaProjects/dms/frontend/src/pages/dealer/Bookings.tsx' is not a module.
+src/App.tsx(32,31): error TS2306: File '/Users/saipranavsoma/IdeaProjects/dms/frontend/src/pages/employee/Customers.tsx' is not a module.
+src/pages/admin/Customers.tsx(2,20): error TS6133: 'useMutation' is declared but its value is never read.
+src/pages/admin/Customers.tsx(29,9): error TS6133: 'queryClient' is declared but its value is never read.
+src/pages/admin/Inventory.tsx(3,19): error TS6133: 'Truck' is declared but its value is never read.
+src/pages/admin/Inventory.tsx(12,39): error TS6133: 'FuelType' is declared but its value is never read.
+src/pages/admin/Inventory.tsx(12,49): error TS6133: 'Transmission' is declared but its value is never read.
+src/pages/admin/Inventory.tsx(126,35): error TS2345: Argument of type 'Partial<{ variant: string; make: string; model: string; year: number; fuelType: "PETROL" | "DIESEL" | "ELECTRIC" | "HYBRID" | "CNG"; transmission: "MANUAL" | "AUTOMATIC" | "CVT" | "DCT"; basePrice: number; globalStock: number; }>' is not assignable to parameter of type 'Partial<CreateMasterCarRequest>'.
+  Types of property 'fuelType' are incompatible.
+    Type '"PETROL" | "DIESEL" | "ELECTRIC" | "HYBRID" | "CNG" | undefined' is not assignable to type 'FuelType | undefined'.
+      Type '"PETROL"' is not assignable to type 'FuelType | undefined'.
+src/pages/admin/Inventory.tsx(181,27): error TS2345: Argument of type '{ variant: string; make: string; model: string; year: number; fuelType: "PETROL" | "DIESEL" | "ELECTRIC" | "HYBRID" | "CNG"; transmission: "MANUAL" | "AUTOMATIC" | "CVT" | "DCT"; basePrice: number; globalStock: number; }' is not assignable to parameter of type 'CreateMasterCarRequest'.
+  Types of property 'fuelType' are incompatible.
+    Type '"PETROL" | "DIESEL" | "ELECTRIC" | "HYBRID" | "CNG"' is not assignable to type 'FuelType'.
+      Type '"PETROL"' is not assignable to type 'FuelType'.
+src/pages/admin/Inventory.tsx(420,21): error TS2322: Type '{ value: string; onChange: (e: ChangeEvent<HTMLInputElement>) => void; placeholder: string; icon: Element; }' is not assignable to type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'.
+  Property 'icon' does not exist on type 'IntrinsicAttributes & InputProps & RefAttributes<HTMLInputElement>'.
+src/pages/admin/TestDrives.tsx(2,20): error TS6133: 'useMutation' is declared but its value is never read.
+src/pages/admin/TestDrives.tsx(30,9): error TS6133: 'queryClient' is declared but its value is never read.
+src/pages/dealer/Customers.tsx(147,27): error TS2345: Argument of type 'number | null' is not assignable to parameter of type 'SetStateAction<number | undefined>'.
+  Type 'null' is not assignable to type 'SetStateAction<number | undefined>'.
+src/pages/dealer/Dashboard.tsx(8,17): error TS6133: 'Car' is declared but its value is never read.
+src/pages/dealer/Dashboard.tsx(15,25): error TS2339: Property 'dashboard' does not exist on type '{ customers: { all: readonly ["customers"]; lists: () => readonly ["customers", "list"]; list: (filters: Record<string, any>) => readonly ["customers", "list", Record<string, any>]; details: () => readonly [...]; detail: (id: number) => readonly [...]; history: (id: number) => readonly [...]; }; ... 6 more ...; empl...'.
+src/pages/dealer/Dashboard.tsx(50,13): error TS2322: Type '"indigo"' is not assignable to type '"blue" | "green" | "yellow" | "red" | "purple" | undefined'.
+src/pages/dealer/Dashboard.tsx(60,27): error TS2339: Property 'totalBookings' does not exist on type 'DashboardStats'.
+src/pages/dealer/Dashboard.tsx(66,33): error TS2339: Property 'monthlyRevenue' does not exist on type 'DashboardStats'.
+src/pages/dealer/Dashboard.tsx(68,13): error TS2322: Type '"emerald"' is not assignable to type '"blue" | "green" | "yellow" | "red" | "purple" | undefined'.
+src/pages/dealer/Dashboard.tsx(107,71): error TS2339: Property 'newLeads' does not exist on type 'DashboardStats'.
+src/pages/dealer/Dashboard.tsx(111,73): error TS2339: Property 'qualifiedLeads' does not exist on type 'DashboardStats'.
+src/pages/dealer/Dashboard.tsx(115,72): error TS2339: Property 'wonLeads' does not exist on type 'DashboardStats'.
+src/pages/dealer/Dashboard.tsx(136,73): error TS2339: Property 'partialPayment' does not exist on type 'DashboardStats'.
+src/pages/dealer/Dashboard.tsx(140,72): error TS2339: Property 'paidBookings' does not exist on type 'DashboardStats'.
+src/pages/dealer/Dashboard.tsx(144,67): error TS2339: Property 'readyForDelivery' does not exist on type 'DashboardStats'.
+src/pages/dealer/Employees.tsx(85,36): error TS2353: Object literal may only specify known properties, and 'isActive' does not exist in type 'UpdateEmployeeRequest'.
+src/pages/dealer/Inventory.tsx(10,27): error TS6133: 'MasterCar' is declared but its value is never read.
+src/pages/dealer/Inventory.tsx(43,35): error TS2339: Property 'list' does not exist on type '{ all: readonly ["inventory"]; masterCars: { all: readonly ["inventory", "master-cars"]; lists: () => readonly ["inventory", "master-cars", "list"]; list: (filters: Record<string, any>) => readonly ["inventory", "master-cars", "list", Record<...>]; detail: (id: number) => readonly [...]; }; allocations: { ...; }; re...'.
+src/pages/dealer/Inventory.tsx(50,25): error TS2339: Property 'masterCars' does not exist on type '{ customers: { all: readonly ["customers"]; lists: () => readonly ["customers", "list"]; list: (filters: Record<string, any>) => readonly ["customers", "list", Record<string, any>]; details: () => readonly [...]; detail: (id: number) => readonly [...]; history: (id: number) => readonly [...]; }; ... 6 more ...; empl...'.
+src/pages/dealer/Inventory.tsx(56,25): error TS2339: Property 'inventoryRequests' does not exist on type '{ customers: { all: readonly ["customers"]; lists: () => readonly ["customers", "list"]; list: (filters: Record<string, any>) => readonly ["customers", "list", Record<string, any>]; details: () => readonly [...]; detail: (id: number) => readonly [...]; history: (id: number) => readonly [...]; }; ... 6 more ...; empl...'.
+src/pages/dealer/Inventory.tsx(71,67): error TS2345: Argument of type '"SOLD"' is not assignable to parameter of type 'CarStatus'.
+src/pages/dealer/Inventory.tsx(84,59): error TS2339: Property 'inventoryRequests' does not exist on type '{ customers: { all: readonly ["customers"]; lists: () => readonly ["customers", "list"]; list: (filters: Record<string, any>) => readonly ["customers", "list", Record<string, any>]; details: () => readonly [...]; detail: (id: number) => readonly [...]; history: (id: number) => readonly [...]; }; ... 6 more ...; empl...'.
+src/pages/dealer/Inventory.tsx(209,59): error TS2339: Property 'carName' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(210,55): error TS2339: Property 'carVariant' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(220,48): error TS2339: Property 'approvedQuantity' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(549,65): error TS2339: Property 'carName' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(553,65): error TS2339: Property 'carVariant' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(557,65): error TS2339: Property 'requestedQuantity' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(559,36): error TS2339: Property 'approvedQuantity' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(562,82): error TS2339: Property 'approvedQuantity' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(569,36): error TS2339: Property 'processedDate' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(572,76): error TS2339: Property 'processedDate' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(578,32): error TS2339: Property 'dealerNotes' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Inventory.tsx(581,96): error TS2339: Property 'dealerNotes' does not exist on type 'InventoryRequest'.
+src/pages/dealer/Leads.tsx(203,27): error TS2345: Argument of type 'number | null' is not assignable to parameter of type 'SetStateAction<number | undefined>'.
+  Type 'null' is not assignable to type 'SetStateAction<number | undefined>'.
+src/pages/dealer/Reports.tsx(16,23): error TS6133: 'flattenForCSV' is declared but its value is never read.
+src/pages/dealer/TestDrives.tsx(139,35): error TS2339: Property 'available' does not exist on type '{ all: readonly ["inventory"]; masterCars: { all: readonly ["inventory", "master-cars"]; lists: () => readonly ["inventory", "master-cars", "list"]; list: (filters: Record<string, any>) => readonly ["inventory", "master-cars", "list", Record<...>]; detail: (id: number) => readonly [...]; }; allocations: { ...; }; re...'.
+src/pages/dealer/TestDrives.tsx(583,34): error TS2339: Property 'notes' does not exist on type 'TestDrive'.
+src/pages/dealer/TestDrives.tsx(586,98): error TS2339: Property 'notes' does not exist on type 'TestDrive'.
+src/pages/employee/Bookings.tsx(123,59): error TS2339: Property 'dashboard' does not exist on type '{ customers: { all: readonly ["customers"]; lists: () => readonly ["customers", "list"]; list: (filters: Record<string, any>) => readonly ["customers", "list", Record<string, any>]; details: () => readonly [...]; detail: (id: number) => readonly [...]; history: (id: number) => readonly [...]; }; ... 6 more ...; empl...'.
+src/pages/employee/Bookings.tsx(137,59): error TS2339: Property 'dashboard' does not exist on type '{ customers: { all: readonly ["customers"]; lists: () => readonly ["customers", "list"]; list: (filters: Record<string, any>) => readonly ["customers", "list", Record<string, any>]; details: () => readonly [...]; detail: (id: number) => readonly [...]; history: (id: number) => readonly [...]; }; ... 6 more ...; empl...'.
+src/pages/employee/Dashboard.tsx(8,10): error TS6133: 'UserCircle' is declared but its value is never read.
+src/pages/employee/Dashboard.tsx(8,22): error TS6133: 'TrendingUp' is declared but its value is never read.
+src/pages/employee/Dashboard.tsx(15,25): error TS2339: Property 'dashboard' does not exist on type '{ customers: { all: readonly ["customers"]; lists: () => readonly ["customers", "list"]; list: (filters: Record<string, any>) => readonly ["customers", "list", Record<string, any>]; details: () => readonly [...]; detail: (id: number) => readonly [...]; history: (id: number) => readonly [...]; }; ... 6 more ...; empl...'.
+src/pages/employee/Dashboard.tsx(48,27): error TS2339: Property 'followupsToday' does not exist on type 'DashboardStats'.
+src/pages/employee/Dashboard.tsx(50,13): error TS2322: Type '"orange"' is not assignable to type '"blue" | "green" | "yellow" | "red" | "purple" | undefined'.
+src/pages/employee/Dashboard.tsx(66,33): error TS2339: Property 'myRevenue' does not exist on type 'DashboardStats'.
+src/pages/employee/Dashboard.tsx(68,13): error TS2322: Type '"emerald"' is not assignable to type '"blue" | "green" | "yellow" | "red" | "purple" | undefined'.
+src/pages/employee/Dashboard.tsx(107,71): error TS2339: Property 'newLeads' does not exist on type 'DashboardStats'.
+src/pages/employee/Dashboard.tsx(111,73): error TS2339: Property 'qualifiedLeads' does not exist on type 'DashboardStats'.
+src/pages/employee/Dashboard.tsx(115,72): error TS2339: Property 'wonLeads' does not exist on type 'DashboardStats'.
+src/pages/employee/Dashboard.tsx(140,71): error TS2339: Property 'completedTestDrives' does not exist on type 'DashboardStats'.
+src/pages/employee/Dashboard.tsx(145,30): error TS2339: Property 'myRevenue' does not exist on type 'DashboardStats'.
+src/pages/employee/Leads.tsx(133,59): error TS2339: Property 'dashboard' does not exist on type '{ customers: { all: readonly ["customers"]; lists: () => readonly ["customers", "list"]; list: (filters: Record<string, any>) => readonly ["customers", "list", Record<string, any>]; details: () => readonly [...]; detail: (id: number) => readonly [...]; history: (id: number) => readonly [...]; }; ... 6 more ...; empl...'.
+src/pages/employee/Leads.tsx(148,59): error TS2339: Property 'dashboard' does not exist on type '{ customers: { all: readonly ["customers"]; lists: () => readonly ["customers", "list"]; list: (filters: Record<string, any>) => readonly ["customers", "list", Record<string, any>]; details: () => readonly [...]; detail: (id: number) => readonly [...]; history: (id: number) => readonly [...]; }; ... 6 more ...; empl...'.
+src/pages/employee/TestDrives.tsx(133,59): error TS2339: Property 'dashboard' does not exist on type '{ customers: { all: readonly ["customers"]; lists: () => readonly ["customers", "list"]; list: (filters: Record<string, any>) => readonly ["customers", "list", Record<string, any>]; details: () => readonly [...]; detail: (id: number) => readonly [...]; history: (id: number) => readonly [...]; }; ... 6 more ...; empl...'.
+src/pages/employee/TestDrives.tsx(519,34): error TS2339: Property 'notes' does not exist on type 'TestDrive'.
+src/pages/employee/TestDrives.tsx(522,98): error TS2339: Property 'notes' does not exist on type 'TestDrive'.
+src/services/bookingService.ts(2,46): error TS6133: 'PaginationParams' is declared but its value is never read.
+src/services/carService.ts(2,160): error TS6133: 'InventoryRequestStatus' is declared but its value is never read.
+src/services/leadService.ts(2,43): error TS6133: 'PaginationParams' is declared but its value is never read.
+src/services/testDriveService.ts(2,48): error TS6133: 'PaginationParams' is declared but its value is never read.
